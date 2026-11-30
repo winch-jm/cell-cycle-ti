@@ -32,4 +32,3 @@ To address the goal at hand, we propose the following workflow:
 Paper resources:
 - [Laplacian Eigenmaps](https://papers.nips.cc/paper_files/paper/2001/hash/f106b7f99d2cb30c3db1c3cc0fde9ccb-Abstract.html)
 - [Diffusion Maps](https://www.sciencedirect.com/science/article/pii/S1063520306000546)
-- [Lior Pachter's criticism of trajectory inference and RNA Velocity](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010492)
